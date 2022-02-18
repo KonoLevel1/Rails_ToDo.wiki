@@ -12,3 +12,6 @@
 ## SQLite3導入
 1. コマンドプロンプトでインストールコマンドを入力
 `gem install sqlite3`
+2. https://sqlite.org/download.html より、sqlite-dll-win64-x64-xxxxxxx.zip をダウンロード
+3. https://sqlite.org/download.html より、sqlite-tools-win32-x86-xxxxxxx.zip をダウンロード
+4. ダウンロードした中から、sqlite3.exeとsqlite3.dllをC:\Ruby30-x64\binにコピー
