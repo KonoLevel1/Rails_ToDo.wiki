@@ -9,3 +9,6 @@
 `gem install rails`
 2. コマンドプロンプトでバージョン確認コマンドを入力
 `rails -v`
+## SQLite3導入
+1. コマンドプロンプトでインストールコマンドを入力
+`gem install sqlite3`
